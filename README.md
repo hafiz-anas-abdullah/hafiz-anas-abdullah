@@ -14,8 +14,9 @@ I build the backends behind **payments, subscriptions and multi-role platforms**
 | --- | --- | --- |
 | [GymPassport](https://gympassport.pk) | Core backend and Laravel → NestJS modernisation for a multi-portal corporate wellness platform (500+ venues) | NestJS, MongoDB, Next.js, PayFast |
 | [BNW Collections](https://bnwcollections.com) | Laravel e-commerce (10K+ products) and an OpenAI search API for mixed Urdu/English WhatsApp queries | Laravel, MySQL, OpenAI |
-| [Saturno Movement](https://saturnomovement.com) & Calisfix | Subscription fitness platforms: one membership across Stripe (web) and Apple IAP (iOS); localised pricing and Paymob | NestJS, Next.js, Stripe, Apple IAP, Paymob |
-| WAPDA Provident Fund | Moved a legacy COBOL system to Core PHP and Oracle for Pakistan's power sector | PHP, Oracle SQL |
+| [Saturno Movement](https://saturnomovement.com) & [Calisfix](https://calisfix.com) | Subscription fitness platforms: one membership across Stripe (web) and Apple IAP (iOS); localised pricing and Paymob | NestJS, Next.js, Stripe, Apple IAP, Paymob |
+| [The Oasis Golf & Aqua Resort](https://play.google.com/store/apps/details?id=com.totalsoft.theoasis) & Sozo Water Park | Member app backend (bookings, guest reservations, billing) and park ticketing software | CodeIgniter, MySQL |
+| WAPDA Provident Fund & Complaint Management | Moved a legacy COBOL provident-fund system to Core PHP and Oracle, and built WAPDA's complaint management system | PHP, Oracle SQL |
 
 Case studies with screens and demos → [portfolio](https://hafiz-anas-abdullah.github.io/#work)
 
