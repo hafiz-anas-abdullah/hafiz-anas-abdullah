@@ -30,4 +30,4 @@ NestJS · Node.js · TypeScript · Laravel · PHP · MongoDB · MySQL · Redis/B
 
 ## Open to
 
-Senior backend / full stack / tech lead roles (on-site or hybrid in Lahore) and freelance work: payment & subscription integrations, API builds, Laravel → NestJS modernisation. → hafizmwk@gmail.com
+Senior backend / full stack / tech lead roles (remote, or on-site / hybrid in Lahore) and freelance work: payment & subscription integrations, API builds, Laravel → NestJS modernisation. → hafizmwk@gmail.com
