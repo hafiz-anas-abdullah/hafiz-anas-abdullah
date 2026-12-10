@@ -14,7 +14,7 @@ I build the backends behind **payments, subscriptions and multi-role platforms**
 | --- | --- | --- |
 | [GymPassport](https://gympassport.pk) | Core backend and Laravel → NestJS modernisation for a multi-portal corporate wellness platform (500+ venues) | NestJS, MongoDB, Next.js, PayFast |
 | [BNW Collections](https://bnwcollections.com) | Laravel e-commerce (10K+ products) and an OpenAI search API for mixed Urdu/English WhatsApp queries | Laravel, MySQL, OpenAI |
-| CalisFix & SM Fitness | Subscription platforms: localised pricing, coupons, Stripe + Apple IAP kept in sync | NestJS, Next.js, Stripe, Paymob |
+| [Saturno Movement](https://saturnomovement.com) & Calisfix | Subscription fitness platforms: one membership across Stripe (web) and Apple IAP (iOS); localised pricing and Paymob | NestJS, Next.js, Stripe, Apple IAP, Paymob |
 | WAPDA Provident Fund | Moved a legacy COBOL system to Core PHP and Oracle for Pakistan's power sector | PHP, Oracle SQL |
 
 Case studies with screens and demos → [portfolio](https://hafiz-anas-abdullah.github.io/#work)
