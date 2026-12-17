@@ -14,9 +14,9 @@ I build the backends behind **payments, subscriptions and multi-role platforms**
 | --- | --- | --- |
 | [GymPassport](https://gympassport.pk) | Core backend and Laravel → NestJS modernisation for a multi-portal corporate wellness platform (500+ venues) | NestJS, MongoDB, Next.js, PayFast |
 | [BNW Collections](https://bnwcollections.com) | Laravel e-commerce (10K+ products) and an OpenAI search API for mixed Urdu/English WhatsApp queries | Laravel, MySQL, OpenAI |
-| [Saturno Movement](https://saturnomovement.com) & [Calisfix](https://calisfix.com) | Subscription fitness platforms: one membership across Stripe (web) and Apple IAP (iOS); localised pricing and Paymob | NestJS, Next.js, Stripe, Apple IAP, Paymob |
-| [The Oasis Golf & Aqua Resort](https://play.google.com/store/apps/details?id=com.totalsoft.theoasis) & Sozo Water Park | Member app backend (bookings, guest reservations, billing) and park POS ticketing (tills, entry and ride tickets, role-based access, reporting) | CodeIgniter, MySQL |
-| WAPDA Provident Fund & Complaint Management | Moved a legacy COBOL provident-fund system to Core PHP and Oracle; built WAPDA's complaint management system in Core PHP and MySQL | PHP, Oracle SQL, MySQL |
+| [Saturno Movement](https://saturnomovement.com) & [Calisfix](https://calisfix.com) | Subscription fitness platforms: Stripe on the web for Saturno, PayTabs (Saudi Arabia) for Calisfix, and Apple IAP on iOS for both; localised pricing | NestJS, Next.js, Stripe, PayTabs, Apple IAP |
+| [The Oasis Golf & Aqua Resort](https://play.google.com/store/apps/details?id=com.totalsoft.theoasis) & Sozo Water Park | Member app backend (bookings, guest reservations, billing) and park ticketing software | CodeIgniter, MySQL |
+| WAPDA Provident Fund & Complaint Management | Moved a legacy COBOL provident-fund system to Core PHP and Oracle, and built WAPDA's complaint management system | PHP, Oracle SQL |
 
 Case studies with screens and demos → [portfolio](https://hafiz-anas-abdullah.github.io/#work)
 
@@ -26,8 +26,8 @@ My production work is client-owned. Reference builds that show how I structure r
 
 ## Stack
 
-NestJS · Node.js · TypeScript · Laravel · PHP · MongoDB · MySQL · Redis/Bull · React · Next.js · Stripe · Apple IAP · PayFast · Paymob · AWS S3 · Firebase
+NestJS · Node.js · TypeScript · Laravel · PHP · MongoDB · MySQL · Redis/Bull · React · Next.js · Stripe · Apple IAP · PayFast · PayTabs · AWS S3 · Firebase
 
 ## Open to
 
-Senior backend / full stack / tech lead roles (remote, or on-site / hybrid in Lahore) and freelance work: payment & subscription integrations, API builds, Laravel → NestJS modernisation. → hafizmwk@gmail.com
+Senior backend / full stack / tech lead roles (on-site or hybrid in Lahore) and freelance work: payment & subscription integrations, API builds, Laravel → NestJS modernisation. → hafizmwk@gmail.com
